@@ -1,0 +1,12 @@
+<h2>Homepage</h2>
+
+{# INTENTIONALLY BROKEN: students must fix #}
+{% if request.user.is_authenticted %}
+  <form method="post" action="{% url 'logout' %}"></form>
+  {% csrf_token %}
+  <button type="submit">Logout</button>
+  </form>
+{% else %}
+  No user login
+  <a href="{% url 'login' %}">Login</a>
+{% endif %}

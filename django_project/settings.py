@@ -60,7 +60,7 @@ ROOT_URLCONF = 'django_project.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR / "templates"],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -127,3 +127,15 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.0/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+STATIC_URL = "/static/"
+LOGIN_REDIRECT_URL = "/"
+LOGOUT_REDIRECT_URL = "/"
+CSRF_TRUSTED_ORIGINS = [
+    "https://*.replit.dev",
+    "https://*.picard.replit.dev",
+]
+ALLOWED_HOSTS = ["*"]  # or your exact host(s)
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://7e387110-04ba-4efb-b597-8df72e67ac46-00-3shs5bqdu15i3.picard.replit.dev:8000",
+]
